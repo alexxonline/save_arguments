@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "save_arguments"
+version = "0.1.0"
+description = "A simple python package to save function arguments to pickle."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Alex Saez", email = "alex@alexsaez.net"}
+]
+dependencies = []
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/alexxonline/save_arguments"
